@@ -1,0 +1,39 @@
+---
+const navLinks = [
+  { label: 'About', href: '/#about' },
+  { label: 'Events', href: '/#events' },
+  { label: 'Schedule', href: '/#schedule' },
+  { label: 'Speakers', href: '/#speakers' },
+  { label: 'Sponsors', href: '/#sponsors' },
+  { label: 'FAQ', href: '/#faq' },
+  { label: 'Team', href: '/team' },
+];
+---
+
+<header class="fixed top-4 inset-x-0 z-50 px-4">
+  <nav class="glass-card mx-auto flex max-w-6xl items-center justify-between rounded-2xl px-5 py-3">
+    <a href="/" class="flex items-center gap-2.5 text-lg font-bold tracking-tight text-white">
+      <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-sky-400 to-purple-600 font-mono-tech text-sm font-bold text-slate-950">
+        T4
+      </span>
+      <span>TRIVERSE <span class="text-sky-400">4.0</span></span>
+    </a>
+
+    <ul class="hidden items-center gap-6 text-sm font-medium text-slate-300 md:flex">
+      {navLinks.map((link) => (
+        <li>
+          <a href={link.href} class="transition-colors hover:text-sky-400">
+            {link.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <a
+      href="/#register"
+      class="rounded-xl bg-sky-400 px-4 py-2 text-sm font-semibold text-slate-950 shadow-lg shadow-sky-400/25 transition hover:bg-sky-300"
+    >
+      Register
+    </a>
+  </nav>
+</header>

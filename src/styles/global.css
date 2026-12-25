@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer base {
+    :root {
+        --bg-space: #030014;
+        --accent-cyan: #38bdf8;
+        --accent-violet: #a855f7;
+    }
+
+    html {
+        background-color: var(--bg-space);
+        color: #f8fafc;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        scroll-behavior: smooth;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        font-family: 'Space Grotesk', sans-serif;
+    }
+}
+
+.glass-card {
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.06) 0%,
+            rgba(255, 255, 255, 0.015) 100%);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
+}
+
+.glass-card:hover {
+    border-color: rgba(56, 189, 248, 0.4);
+    box-shadow: 0 0 30px -5px rgba(56, 189, 248, 0.2);
+}
+
+.font-mono-tech {
+    font-family: 'JetBrains Mono', monospace;
+}
